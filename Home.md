@@ -7,7 +7,7 @@ Ali Amin and
 Quang Tran 
 
 ## Iteration 1
-For Iteration 1, the customer of a sandwich shop can click on three types of sandwiches, and place an order. The app will generate a receipt for them, while the app will attempt to make each sandwich with the current inventory of ingredients. If there are not enough ingredients for a sandwich the app will prompt the user to pick something else. 
+For Iteration 1, the customer of a sandwich shop can click on three types of sandwiches, and place an order. The app will generate a receipt for them, and will also attempt to make each sandwich with the current inventory of ingredients. If there are not enough ingredients for a sandwich the app will prompt the user to pick something else. 
 
 To run the app: [download the runnable jar file](https://github.com/TimothyLai77/eecs-3311-project/raw/main/VirtualRestaurantAssistant.jar), and run. 
 
