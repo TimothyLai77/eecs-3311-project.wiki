@@ -20,4 +20,5 @@ The major code files:
 * Inventory + MapInventory
 
 [System Architecture Sketch](https://github.com/TimothyLai77/eecs-3311-project/blob/main/Documentation/Itr1_System_architecture_Sketch.png)
+
 [UML Class Diagrams](https://github.com/TimothyLai77/eecs-3311-project/blob/main/Documentation/Itr1_UML_Class_Diagrams.png)
