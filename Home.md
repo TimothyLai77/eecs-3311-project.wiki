@@ -1,9 +1,23 @@
-Welcome to the eecs-3311-project wiki!
-
-For our 3311 project wiki outlining architecture, class diagrams, plan and meeting minutes.
+# Welcome to the eecs-3311-project wiki!
 
 Timothy Lai, 
 Muhammad Qassim, 
 Aum Patel, 
 Ali Amin and 
-Quang Taran 
+Quang Tran 
+
+## Iteration 1
+For Iteration 1, the customer of a sandwich shop can click on three types of sandwiches, and place an order. The app will generate a receipt for them, while the app will attempt to make each sandwich with the current inventory of ingredients. If there are not enough ingredients for a sandwich the app will prompt the user to pick something else. 
+
+To run the app: [download the runnable jar file](https://github.com/TimothyLai77/eecs-3311-project/raw/main/VirtualRestaurantAssistant.jar), and run. 
+
+The code is separated into model, view, and controller packages. Model contains most of app (Sandwich classes, Sandwich factories, Inventory, etc.). The view package contains files related to the graphical user interface. The controller package contains code to communicate between the model and the view. 
+
+The major code files:
+* SandwichCreator
+* OrderUIController
+* Sandwich
+* Inventory + MapInventory
+
+[System Architecture Sketch](https://github.com/TimothyLai77/eecs-3311-project/blob/main/Documentation/Itr1_System_architecture_Sketch.png)
+[UML Class Diagrams](https://github.com/TimothyLai77/eecs-3311-project/blob/main/Documentation/Itr1_UML_Class_Diagrams.png)
