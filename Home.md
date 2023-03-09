@@ -31,3 +31,9 @@ This iteration was the result of showcasing the MVP of the Virtual Restaurant As
 After showcasing the client wanted to add an additional feature in the product which was to highlight the most popular sandwiches of the day based on customer demand. This was done by adding empty database to log the sandwiches ordered by the app and highlighting the most popular choice on the introduction screen. 
 
 The second iteration also consisted of implementing toppings choice to the customer ordered base sandwich. This was done by creating a second UI screen where the base sandwich choice was complimented by topping such as Veggie choice (Tomato and/or Lettuce), Sauce Choice (Ketchcup and/or Mayo), Cheese Choice (Cheddar and/or American). 
+
+[System Architecture Sketch](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/updated%20sas.png).
+
+[Original Iteration 2 Stories](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration2_original_stories.png)
+
+[Updated Iteration 2 Stories](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration2_updated_stories_with_client_feature.png) 
