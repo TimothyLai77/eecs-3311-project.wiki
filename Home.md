@@ -32,6 +32,8 @@ After showcasing the client wanted to add an additional feature in the product w
 
 The second iteration also consisted of implementing toppings choice to the customer ordered base sandwich. This was done by creating a second UI screen where the base sandwich choice was complimented by topping such as Veggie choice (Tomato and/or Lettuce), Sauce Choice (Ketchcup and/or Mayo), Cheese Choice (Cheddar and/or American). 
 
+### Documentation
+
 [System Architecture Sketch](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/updated%20sas.png).
 
 [Updated UML Diagram](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration_2_UML_diagrams.pdf)
@@ -39,3 +41,9 @@ The second iteration also consisted of implementing toppings choice to the custo
 [Original Iteration 2 Stories and Developer Tasks](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration2_original_stories.png)
 
 [Updated Iteration 2 Stories and Developer Tasks](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration2_updated_stories_with_client_feature.png) 
+
+### Running the App
+* Download the executable .jar file [PLACEHOLDER]
+* Download the SQL database setup script [here](https://github.com/TimothyLai77/eecs-3311-project/blob/main/databaseSetup.sql)
+* Run the SQL script in MySQL Workbench
+* Run the .jar file
