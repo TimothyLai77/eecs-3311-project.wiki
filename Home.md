@@ -45,5 +45,7 @@ The second iteration also consisted of implementing toppings choice to the custo
 ### Running the App
 * Download the executable .jar file [PLACEHOLDER]
 * Download the SQL database setup script [here](https://github.com/TimothyLai77/eecs-3311-project/blob/main/databaseSetup.sql)
+   * Username for database: `root`
+   * Password for database: `root1234`
 * Run the SQL script in MySQL Workbench
 * Run the .jar file
