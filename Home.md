@@ -32,6 +32,8 @@ After showcasing the client wanted to add an additional feature in the product w
 
 The second iteration also consisted of implementing toppings choice to the customer ordered base sandwich. This was done by creating a second UI screen where the base sandwich choice was complimented by topping such as Veggie choice (Tomato and/or Lettuce), Sauce Choice (Ketchcup and/or Mayo), Cheese Choice (Cheddar and/or American). 
 
+A major user story worked on was reimagining the manager side UI to streamline process of adding / modifying ingredients resulting in minimized user error. 
+
 ### Documentation
 
 [System Architecture Sketch](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/updated%20sas.png).
