@@ -47,7 +47,8 @@ A major user story worked on was reimagining the manager side UI to streamline p
 ### Running the App
 * Download the VirtualRestaurantAssistant.jar from the root folder
 * Setup the SQL Database (see below)
-* Run the .jar file
+* Run the .jar file 
+   * Note: At least Java 18 might be needed to run the file.
 
 ### MySQL database setup
 There are two sql scripts provided, both will create the database the app will use and create the tables. 
