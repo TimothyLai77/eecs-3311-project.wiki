@@ -22,7 +22,7 @@ The major code files:
 
 [System Architecture Sketch](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Itr1_System_architecture_Sketch.png)
 
-[UML Class Diagrams](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Itr1_UML_Class_Diagrams.png)
+[UML Class Diagrams](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration2_uml_diagram.pdf)
 
 ## Iteration 2
 
