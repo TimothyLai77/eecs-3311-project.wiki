@@ -77,15 +77,15 @@ In addition issues brought up from our QA have also been resolved. We have imple
 
 ### Documentation 
 
-[System Architecture Sketch]()
+[System Architecture Sketch](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/System_Architecure_Sketch.pdf)
 
-[UML Class Diagram]()
+[UML Class Diagram](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/UML%20Class%20DIagrams.drawio.pdf)
 
-[Refactoring Report]()
+[Refactoring Report](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/Refactor%20Writeup.pdf)
 
-[Addressing our issues]()
+[Addressing our issues](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/EECS%203311%20-%20QA%20Bug%20Fix%20Report.pdf)
 
-[QA report for Team2]()
+[QA report for Team2](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/3311%20QA%20Report.pdf)
 
 [Retrospective writeup]()
 
