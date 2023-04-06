@@ -85,9 +85,9 @@ In addition issues brought up from our QA have also been resolved. We have imple
 
 [Addressing our issues](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/EECS%203311%20-%20QA%20Bug%20Fix%20Report.pdf)
 
-[QA report for Team2](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/3311%20QA%20Report.pdf)
+[QA report for Team2](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/Bug%20Report%20List%20for%20Team2.pdf)
 
-[Retrospective writeup]()
+[Retrospective writeup](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/Software%20Design%20Retrospective.pdf)
 
 
 ### Running the App
