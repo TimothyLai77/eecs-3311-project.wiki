@@ -24,6 +24,8 @@ The major code files:
 
 [UML Class Diagrams](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration2_uml_diagram.pdf)
 
+[Manual Testing](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/Manual%20User%20Story%20Testing.pdf)
+
 ## Iteration 2
 
 This iteration was the result of showcasing the MVP of the Virtual Restaurant Assistant, worked on an iteration 1 based on the clients initial needs and demands.
