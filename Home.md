@@ -24,8 +24,6 @@ The major code files:
 
 [UML Class Diagrams](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%202/iteration2_uml_diagram.pdf)
 
-[Manual Testing](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/Manual%20User%20Story%20Testing.pdf)
-
 ## Iteration 2
 
 This iteration was the result of showcasing the MVP of the Virtual Restaurant Assistant, worked on an iteration 1 based on the clients initial needs and demands.
@@ -91,6 +89,7 @@ In addition issues brought up from our QA have also been resolved. We have imple
 
 [Retrospective writeup](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/Software%20Design%20Retrospective-1.pdf)
 
+[Manual Testing](https://raw.githubusercontent.com/TimothyLai77/eecs-3311-project/main/Documentation/Iteration%203/Manual%20User%20Story%20Testing.pdf)
 
 ### Running the App
 * Download the VirtualRestaurantAssistant.jar from the root folder
